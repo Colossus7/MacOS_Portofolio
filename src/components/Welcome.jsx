@@ -16,7 +16,7 @@ const FONT_WEIGHTS = {
   title: {min:400, max: 900, default: 400},
 }
 const textHover = (container, type) => {
-  if(!container) return;
+  if(!container) return () => {};
 
   const letters = container.querySelectorAll("span");
   const {min, max, default: base} = FONT_WEIGHTS[type];
@@ -76,11 +76,11 @@ const Welcome = () => {
         )}
       </p>
       <h1 ref={titleRef} className="mt-7">{
-        renderText("Portofolio", "text-9xl italic font-georama")
+        renderText("Portfolio", "text-9xl italic font-georama")
       }</h1>
 
       <div className="small-screen">
-        <p>This Portofolio is designed for desktop / tabled screens only.</p>
+        <p>This Portfolio is designed for desktop / tablet screens only.</p>
       </div>
 
     </section>
