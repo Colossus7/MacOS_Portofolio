@@ -10,29 +10,19 @@ const useWindowStore = create(
         if (!state.windows[windowKey]) return;
         const win = state.windows[windowKey];
         win.isOpen = true;
-        win.Zindex = state.nextZIndex;
+        win.zIndex = state.nextZIndex;
         win.data = data ?? win.data;
         state.nextZIndex++;
     }),    closeWindow: (windowKey) => set((state) => {
         if (!state.windows[windowKey]) return state;
         state.windows[windowKey].isOpen = false;
-        state.windows[windowKey].Zindex = INITIAL_Z_INDEX;
+        state.windows[windowKey].zIndex = INITIAL_Z_INDEX;
         state.windows[windowKey].data = null;
     }),
     focusWindow: (windowKey) => set((state) => {
-        if (!state.windows || !state.windows[windowKey]) return state;
-
-        return {
-            ...state,
-            windows: {
-                ...state.windows,
-                [windowKey]: {
-                    ...state.windows[windowKey],
-                    Zindex: state.nextZIndex,
-                },
-            },
-            nextZIndex: state.nextZIndex + 1,
-        };
+       if (!state.windows[windowKey]) return;
+        state.windows[windowKey].zIndex = state.nextZIndex;
+        state.nextZIndex++;
     }),
     minimizeWindow: (windowKey) => set((state) => {
         if (!state.windows[windowKey]) return state;
