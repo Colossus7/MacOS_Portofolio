@@ -493,14 +493,14 @@ export const locations = {
 const INITIAL_Z_INDEX = 1000;
 
 const WINDOW_CONFIG = {
-  finder: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-  contact: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-  resume: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-  safari: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-  photos: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-  terminal: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-  txtfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-  imgfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
+  finder: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
+  contact: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
+  resume: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
+  safari: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
+  photos: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
+  terminal: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
+  txtfile: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
+  imgfile: { isOpen: false, Zindex: INITIAL_Z_INDEX, isMinimized: false, isMaximized: false, data: null },
 };
 
 export { INITIAL_Z_INDEX, WINDOW_CONFIG };
